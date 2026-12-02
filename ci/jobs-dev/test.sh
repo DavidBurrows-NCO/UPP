@@ -184,6 +184,7 @@ rrfs() {
       ORION|HERCULES)
          export NODES='-N 6'
          export N_TASKS_PER_NODE='--ntasks-per-node=40'
+		 export WTIME=00:45:00 
       ;;
       URSA)
          export N_TASKS='--ntasks 240'
